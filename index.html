@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
   <head>
     <meta charset="UTF-8" />
@@ -9,10 +9,492 @@
     <link rel="stylesheet" href="./styles/globals.css" />
     <link rel="stylesheet" href="./styles/style.css" />
     <link rel="stylesheet" href="./styles/animations.css" />
+    <link rel="icon" href="./svg/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./images/touch.png" />
   </head>
   <body class="page">
-    <header class="header"></header>
-    <main></main>
+    <svg
+      width="0"
+      height="0"
+      aria-hidden="true"
+      class="visually-hidden"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <symbol id="disk" viewBox="0 0 21 21">
+        <path
+          fill="currentColor"
+          fill-rule="evenodd"
+          d="M0 0H17V2H19V4H21V21H0ZM2 2V19H4V12H17V19H19V5H17V3H16V9H4V2ZM6 2V7H10V2ZM12 2V7H14V2ZM6 14V19H15V14Z"
+        />
+      </symbol>
+    </svg>
+    <header class="header">
+      <span class="logo">&lt;/HTML&gt;</span>
+      <h1>Закрывающий тег</h1>
+    </header>
+    <main>
+      <article class="card">
+        <h2 class="card__title">
+          Фритрек и нулевой спринт: Подготовка к работе
+        </h2>
+        <div class="picture">
+          <img
+            src="./images/van.png"
+            alt="Белый фургон с красной крышей под звёздным небом"
+            class="picture__image tone-0"
+          /><span class="picture__label">&lt;/HTML&gt;</span>
+        </div>
+        <div class="card__body">
+          <p>
+            У каждого проекта есть момент, когда на экране виден только белый
+            лист. Ещё нет ни сетки, ни цвета, зато уже можно придумать, как
+            собрать страницу.
+          </p>
+          <p>
+            Первая остановка — открыть макет и найти в нём повторяющиеся части.
+          </p>
+        </div>
+        <div class="controls">
+          <button
+            type="button"
+            class="card__icon-button"
+            aria-label="Отметить карточку 1"
+          >
+            <svg
+              class="like-icon"
+              width="39"
+              height="36"
+              viewBox="0 0 39 36"
+              aria-hidden="true"
+            >
+              <g class="heart">
+                <path
+                  class="contour"
+                  fill-rule="evenodd"
+                  d="M9 6h9v3h3V6h9v3h3v9h-3v3h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9v-3H6V9h3ZM9 9v9h3v3h3v3h3v3h3v-3h3v-3h3v-3h3V9h-9v3h-3V9Z"
+                />
+                <path
+                  class="main-body"
+                  fill-rule="evenodd"
+                  d="M9 9h9v3h3V9h9v9h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9Zm6 6v3h3v3h3v-3h3v-3Z"
+                />
+                <path class="core" d="M15 15h9v3h-3v3h-3v-3h-3Z" />
+              </g>
+              <path
+                class="sparks"
+                d="M3 3h3v3H3zM33 3h3v3h-3zM0 15h3v3H0zM36 15h3v3h-3zM6 27h3v3H6zM30 27h3v3h-3zM18 33h3v3h-3z"
+              />
+            </svg></button
+          ><button type="button" class="button card__like-button">
+            <span class="button__text">Like</span>
+          </button>
+        </div>
+      </article>
+      <article class="card">
+        <h2 class="card__title">1 спринт: Я — чистый лист</h2>
+        <div class="picture">
+          <img
+            src="./images/van.png"
+            alt="Белый фургон с красной крышей под звёздным небом"
+            class="picture__image tone-1"
+            loading="lazy"
+          /><span class="picture__label">&lt;body&gt;</span>
+        </div>
+        <div class="card__body">
+          <p>
+            Легче начать с вопроса о содержании. Что здесь заголовок, где
+            начинается статья и какие ссылки относятся к навигации?
+          </p>
+          <p>
+            Если отключить стили, у страницы всё равно должна остаться понятная
+            структура.
+          </p>
+        </div>
+        <div class="controls">
+          <button
+            type="button"
+            class="card__icon-button"
+            aria-label="Отметить карточку 2"
+          >
+            <svg
+              class="like-icon"
+              width="39"
+              height="36"
+              viewBox="0 0 39 36"
+              aria-hidden="true"
+            >
+              <g class="heart">
+                <path
+                  class="contour"
+                  fill-rule="evenodd"
+                  d="M9 6h9v3h3V6h9v3h3v9h-3v3h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9v-3H6V9h3ZM9 9v9h3v3h3v3h3v3h3v-3h3v-3h3v-3h3V9h-9v3h-3V9Z"
+                />
+                <path
+                  class="main-body"
+                  fill-rule="evenodd"
+                  d="M9 9h9v3h3V9h9v9h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9Zm6 6v3h3v3h3v-3h3v-3Z"
+                />
+                <path class="core" d="M15 15h9v3h-3v3h-3v-3h-3Z" />
+              </g>
+              <path
+                class="sparks"
+                d="M3 3h3v3H3zM33 3h3v3h-3zM0 15h3v3H0zM36 15h3v3h-3zM6 27h3v3H6zM30 27h3v3h-3zM18 33h3v3h-3z"
+              />
+            </svg></button
+          ><button type="button" class="button card__like-button">
+            <span class="button__text">Like</span>
+          </button>
+        </div>
+      </article>
+      <article class="card">
+        <h2 class="card__title">1 спринт: А если не получится?</h2>
+        <div class="picture">
+          <img
+            src="./images/van.png"
+            alt="Белый фургон с красной крышей под звёздным небом"
+            class="picture__image tone-2"
+            loading="lazy"
+          /><span class="picture__label">&lt;div&gt;</span>
+        </div>
+        <div class="card__body">
+          <p>
+            Один лишний отступ способен сдвинуть целый экран. Панель вычисленных
+            стилей помогает увидеть, из каких чисел сложилась ширина блока.
+          </p>
+          <p>Иногда разгадка находится в стандартных стилях браузера.</p>
+        </div>
+        <div class="controls">
+          <button
+            type="button"
+            class="card__icon-button"
+            aria-label="Отметить карточку 3"
+          >
+            <svg
+              class="like-icon"
+              width="39"
+              height="36"
+              viewBox="0 0 39 36"
+              aria-hidden="true"
+            >
+              <g class="heart">
+                <path
+                  class="contour"
+                  fill-rule="evenodd"
+                  d="M9 6h9v3h3V6h9v3h3v9h-3v3h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9v-3H6V9h3ZM9 9v9h3v3h3v3h3v3h3v-3h3v-3h3v-3h3V9h-9v3h-3V9Z"
+                />
+                <path
+                  class="main-body"
+                  fill-rule="evenodd"
+                  d="M9 9h9v3h3V9h9v9h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9Zm6 6v3h3v3h3v-3h3v-3Z"
+                />
+                <path class="core" d="M15 15h9v3h-3v3h-3v-3h-3Z" />
+              </g>
+              <path
+                class="sparks"
+                d="M3 3h3v3H3zM33 3h3v3h-3zM0 15h3v3H0zM36 15h3v3h-3zM6 27h3v3H6zM30 27h3v3h-3zM18 33h3v3h-3z"
+              />
+            </svg></button
+          ><button type="button" class="button card__like-button">
+            <span class="button__text">Like</span>
+          </button>
+        </div>
+      </article>
+      <article class="card">
+        <h2 class="card__title">2 спринт: Погоня за идеалом</h2>
+        <div class="picture">
+          <img
+            src="./images/van.png"
+            alt="Белый фургон с красной крышей под звёздным небом"
+            class="picture__image tone-3"
+            loading="lazy"
+          /><span class="picture__label">pixel</span>
+        </div>
+        <div class="card__body">
+          <p>
+            На двух соседних вкладках открыты макет и страница. Шрифт тот же,
+            кегль тоже, а последняя строка никак не помещается.
+          </p>
+          <p>У межстрочного интервала и ширины контейнера тоже есть голос.</p>
+        </div>
+        <div class="controls">
+          <button
+            type="button"
+            class="card__icon-button"
+            aria-label="Отметить карточку 4"
+          >
+            <svg
+              class="like-icon"
+              width="39"
+              height="36"
+              viewBox="0 0 39 36"
+              aria-hidden="true"
+            >
+              <g class="heart">
+                <path
+                  class="contour"
+                  fill-rule="evenodd"
+                  d="M9 6h9v3h3V6h9v3h3v9h-3v3h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9v-3H6V9h3ZM9 9v9h3v3h3v3h3v3h3v-3h3v-3h3v-3h3V9h-9v3h-3V9Z"
+                />
+                <path
+                  class="main-body"
+                  fill-rule="evenodd"
+                  d="M9 9h9v3h3V9h9v9h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9Zm6 6v3h3v3h3v-3h3v-3Z"
+                />
+                <path class="core" d="M15 15h9v3h-3v3h-3v-3h-3Z" />
+              </g>
+              <path
+                class="sparks"
+                d="M3 3h3v3H3zM33 3h3v3h-3zM0 15h3v3H0zM36 15h3v3h-3zM6 27h3v3H6zM30 27h3v3h-3zM18 33h3v3h-3z"
+              />
+            </svg></button
+          ><button type="button" class="button card__like-button">
+            <span class="button__text">Like</span>
+          </button>
+        </div>
+      </article>
+      <article class="card">
+        <h2 class="card__title">2 спринт: О тех, кто рядом</h2>
+        <div class="picture">
+          <img
+            src="./images/van.png"
+            alt="Белый фургон с красной крышей под звёздным небом"
+            class="picture__image tone-4"
+            loading="lazy"
+          /><span class="picture__label">focus</span>
+        </div>
+        <div class="card__body">
+          <p>
+            Чтобы проверить форму, стоит на минуту отложить мышь. Сразу видно, в
+            каком порядке обходятся поля и где теряется фокус.
+          </p>
+          <p>
+            Хорошая рамка вокруг кнопки помогает найти её с первого взгляда.
+          </p>
+        </div>
+        <div class="controls">
+          <button
+            type="button"
+            class="card__icon-button"
+            aria-label="Отметить карточку 5"
+          >
+            <svg
+              class="like-icon"
+              width="39"
+              height="36"
+              viewBox="0 0 39 36"
+              aria-hidden="true"
+            >
+              <g class="heart">
+                <path
+                  class="contour"
+                  fill-rule="evenodd"
+                  d="M9 6h9v3h3V6h9v3h3v9h-3v3h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9v-3H6V9h3ZM9 9v9h3v3h3v3h3v3h3v-3h3v-3h3v-3h3V9h-9v3h-3V9Z"
+                />
+                <path
+                  class="main-body"
+                  fill-rule="evenodd"
+                  d="M9 9h9v3h3V9h9v9h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9Zm6 6v3h3v3h3v-3h3v-3Z"
+                />
+                <path class="core" d="M15 15h9v3h-3v3h-3v-3h-3Z" />
+              </g>
+              <path
+                class="sparks"
+                d="M3 3h3v3H3zM33 3h3v3h-3zM0 15h3v3H0zM36 15h3v3h-3zM6 27h3v3H6zM30 27h3v3h-3zM18 33h3v3h-3z"
+              />
+            </svg></button
+          ><button type="button" class="button card__like-button">
+            <span class="button__text">Like</span>
+          </button>
+        </div>
+      </article>
+      <article class="card">
+        <h2 class="card__title">3 спринт: Обходные стратегии</h2>
+        <div class="picture">
+          <img
+            src="./images/van.png"
+            alt="Белый фургон с красной крышей под звёздным небом"
+            class="picture__image tone-5"
+            loading="lazy"
+          /><span class="picture__label">grid</span>
+        </div>
+        <div class="card__body">
+          <p>
+            На широком экране фотографии складываются в мозаику. На узком
+            достаточно оставить одну колонку и сохранить порядок в разметке.
+          </p>
+          <p>Сетка меняется, история остаётся прежней.</p>
+        </div>
+        <div class="controls">
+          <button
+            type="button"
+            class="card__icon-button"
+            aria-label="Отметить карточку 6"
+          >
+            <svg
+              class="like-icon"
+              width="39"
+              height="36"
+              viewBox="0 0 39 36"
+              aria-hidden="true"
+            >
+              <g class="heart">
+                <path
+                  class="contour"
+                  fill-rule="evenodd"
+                  d="M9 6h9v3h3V6h9v3h3v9h-3v3h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9v-3H6V9h3ZM9 9v9h3v3h3v3h3v3h3v-3h3v-3h3v-3h3V9h-9v3h-3V9Z"
+                />
+                <path
+                  class="main-body"
+                  fill-rule="evenodd"
+                  d="M9 9h9v3h3V9h9v9h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9Zm6 6v3h3v3h3v-3h3v-3Z"
+                />
+                <path class="core" d="M15 15h9v3h-3v3h-3v-3h-3Z" />
+              </g>
+              <path
+                class="sparks"
+                d="M3 3h3v3H3zM33 3h3v3h-3zM0 15h3v3H0zM36 15h3v3h-3zM6 27h3v3H6zM30 27h3v3h-3zM18 33h3v3h-3z"
+              />
+            </svg></button
+          ><button type="button" class="button card__like-button">
+            <span class="button__text">Like</span>
+          </button>
+        </div>
+      </article>
+      <article class="card">
+        <h2 class="card__title">3 спринт: Когда опускаются руки</h2>
+        <div class="picture">
+          <img
+            src="./images/van.png"
+            alt="Белый фургон с красной крышей под звёздным небом"
+            class="picture__image tone-6"
+            loading="lazy"
+          /><span class="picture__label">pause</span>
+        </div>
+        <div class="card__body">
+          <p>
+            Когда взгляд перестаёт замечать разницу между двумя правилами,
+            полезно оставить в примере всего один блок и одно свойство.
+          </p>
+          <p>
+            Маленький пример проще разобрать и проще объяснить другому человеку.
+          </p>
+        </div>
+        <div class="controls">
+          <button
+            type="button"
+            class="card__icon-button"
+            aria-label="Отметить карточку 7"
+          >
+            <svg
+              class="like-icon"
+              width="39"
+              height="36"
+              viewBox="0 0 39 36"
+              aria-hidden="true"
+            >
+              <g class="heart">
+                <path
+                  class="contour"
+                  fill-rule="evenodd"
+                  d="M9 6h9v3h3V6h9v3h3v9h-3v3h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9v-3H6V9h3ZM9 9v9h3v3h3v3h3v3h3v-3h3v-3h3v-3h3V9h-9v3h-3V9Z"
+                />
+                <path
+                  class="main-body"
+                  fill-rule="evenodd"
+                  d="M9 9h9v3h3V9h9v9h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9Zm6 6v3h3v3h3v-3h3v-3Z"
+                />
+                <path class="core" d="M15 15h9v3h-3v3h-3v-3h-3Z" />
+              </g>
+              <path
+                class="sparks"
+                d="M3 3h3v3H3zM33 3h3v3h-3zM0 15h3v3H0zM36 15h3v3h-3zM6 27h3v3H6zM30 27h3v3h-3zM18 33h3v3h-3z"
+              />
+            </svg></button
+          ><button type="button" class="button card__like-button">
+            <span class="button__text">Like</span>
+          </button>
+        </div>
+      </article>
+      <article class="card">
+        <h2 class="card__title">«Сейчас я здесь»</h2>
+        <div class="picture">
+          <img
+            src="./images/van.png"
+            alt="Белый фургон с красной крышей под звёздным небом"
+            class="picture__image tone-7"
+            loading="lazy"
+          /><span class="picture__label">&lt;/HTML&gt;</span>
+        </div>
+        <div class="card__body">
+          <p>
+            Фургон снова у обочины. На этот раз за окном знакомый пейзаж из
+            тегов, переменных и медиазапросов.
+          </p>
+          <p>
+            Следующий поворот — научить страницу отвечать на действия
+            пользователя.
+          </p>
+        </div>
+        <div class="controls">
+          <button
+            type="button"
+            class="card__icon-button"
+            aria-label="Отметить карточку 8"
+          >
+            <svg
+              class="like-icon"
+              width="39"
+              height="36"
+              viewBox="0 0 39 36"
+              aria-hidden="true"
+            >
+              <g class="heart">
+                <path
+                  class="contour"
+                  fill-rule="evenodd"
+                  d="M9 6h9v3h3V6h9v3h3v9h-3v3h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9v-3H6V9h3ZM9 9v9h3v3h3v3h3v3h3v-3h3v-3h3v-3h3V9h-9v3h-3V9Z"
+                />
+                <path
+                  class="main-body"
+                  fill-rule="evenodd"
+                  d="M9 9h9v3h3V9h9v9h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9Zm6 6v3h3v3h3v-3h3v-3Z"
+                />
+                <path class="core" d="M15 15h9v3h-3v3h-3v-3h-3Z" />
+              </g>
+              <path
+                class="sparks"
+                d="M3 3h3v3H3zM33 3h3v3h-3zM0 15h3v3H0zM36 15h3v3h-3zM6 27h3v3H6zM30 27h3v3h-3zM18 33h3v3h-3z"
+              />
+            </svg></button
+          ><button type="button" class="button card__like-button">
+            <span class="button__text">Like</span>
+          </button>
+        </div>
+      </article>
+      <button
+        type="button"
+        class="button save"
+        aria-controls="memory"
+        onclick="document.getElementById('memory').showModal()"
+      >
+        <svg class="disk" aria-hidden="true" viewBox="0 0 21 21">
+          <use href="#disk"></use></svg
+        ><span class="button__text">Сохранить на память</span>
+      </button>
+    </main>
+    <dialog id="memory" aria-labelledby="prompt">
+      <div class="message">
+        <svg class="disk" aria-hidden="true" viewBox="0 0 21 21">
+          <use href="#disk"></use>
+        </svg>
+        <p id="prompt">Вставьте дискету, чтобы продолжить</p>
+      </div>
+      <form method="dialog">
+        <button class="button confirm" type="submit">
+          <span class="button__text">Ок</span>
+        </button>
+      </form>
+    </dialog>
     <script src="./scripts/like.js"></script>
   </body>
 </html>

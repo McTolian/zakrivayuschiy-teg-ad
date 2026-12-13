@@ -1,11 +1,60 @@
-/* Опишите в этом файле все keyframes для проекта и стили анимаций иконки Like.
-
-Будьте внимательны! Для корректной работы скриптов на этом сайте нужно, чтобы в HTML некоторые классы были названы особым образом:
-✦ like-icon — для svg-иконки анимированного сердца
-✦ card__like-button — для кнопки Like рядом с иконкой
-✦ card__icon-button — для кнопки, оборачивающей иконку
-✦ card__icon-button — для кнопки, оборачивающей иконку
-✦ is-liked — для обозначения состояния лайкнутой иконки в виде сердца
-✦ button__text — для обозначения текстового элемента внутри кнопки
-
-*/
+.contour {
+  fill: var(--ink);
+  transition: fill 0.1s linear;
+}
+.core,
+.main-body {
+  fill: transparent;
+  transition: fill 0.3s linear;
+}
+.core {
+  transition-delay: 0.03s;
+}
+.sparks {
+  fill: var(--heart-fill);
+  opacity: 0;
+}
+.card__icon-button:hover :is(.core, .main-body) {
+  fill: var(--ink);
+}
+.card__icon-button:hover .core,
+.like-icon.is-liked .core {
+  transition-delay: 0s;
+}
+.card__icon-button:hover .main-body,
+.like-icon.is-liked .main-body {
+  transition-delay: 0.05s;
+}
+.card__icon-button:active :is(.core, .main-body),
+.card__icon-button .like-icon.is-liked :is(.core, .main-body, .contour) {
+  fill: var(--heart-fill);
+}
+.is-liked .contour {
+  transition: fill 0.3s linear 0.06s;
+}
+.is-liked .heart {
+  transform-origin: center;
+  animation: pulse 0.3s ease-in 0.1s alternate 2;
+}
+.is-liked .sparks {
+  animation: flash 0.3s ease-in 0.3s alternate 2;
+}
+@keyframes pulse {
+  to {
+    transform: scale(1.5);
+  }
+}
+@keyframes flash {
+  to {
+    opacity: 1;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .is-liked .heart,
+  .is-liked .sparks {
+    animation: none;
+  }
+  .button::before {
+    transition: none;
+  }
+}
